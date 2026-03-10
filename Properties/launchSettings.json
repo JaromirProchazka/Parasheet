@@ -1,0 +1,8 @@
+{
+  "profiles": {
+    "Parasheet": {
+      "commandName": "Project",
+      "commandLineArgs": "--minCost 1000 --maxCost 20000 --updater parasheet \"C:\\Users\\jarom\\Desktop\\PG_EXER\\Para\\parasheet (2)\\data\\grid-32.csv\" \"C:\\Users\\jarom\\Desktop\\PG_EXER\\Para\\parasheet (2)\\data\\grid-32.plan\""
+    }
+  }
+}

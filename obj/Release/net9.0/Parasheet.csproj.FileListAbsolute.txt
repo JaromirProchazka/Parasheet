@@ -1,0 +1,14 @@
+C:\Users\jarom\Desktop\PG_EXER\Para\parasheet (2)\bin\Release\net9.0\Parasheet.exe
+C:\Users\jarom\Desktop\PG_EXER\Para\parasheet (2)\bin\Release\net9.0\Parasheet.deps.json
+C:\Users\jarom\Desktop\PG_EXER\Para\parasheet (2)\bin\Release\net9.0\Parasheet.runtimeconfig.json
+C:\Users\jarom\Desktop\PG_EXER\Para\parasheet (2)\bin\Release\net9.0\Parasheet.dll
+C:\Users\jarom\Desktop\PG_EXER\Para\parasheet (2)\bin\Release\net9.0\Parasheet.pdb
+C:\Users\jarom\Desktop\PG_EXER\Para\parasheet (2)\obj\Release\net9.0\Parasheet.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\jarom\Desktop\PG_EXER\Para\parasheet (2)\obj\Release\net9.0\Parasheet.AssemblyInfoInputs.cache
+C:\Users\jarom\Desktop\PG_EXER\Para\parasheet (2)\obj\Release\net9.0\Parasheet.AssemblyInfo.cs
+C:\Users\jarom\Desktop\PG_EXER\Para\parasheet (2)\obj\Release\net9.0\Parasheet.csproj.CoreCompileInputs.cache
+C:\Users\jarom\Desktop\PG_EXER\Para\parasheet (2)\obj\Release\net9.0\Parasheet.dll
+C:\Users\jarom\Desktop\PG_EXER\Para\parasheet (2)\obj\Release\net9.0\refint\Parasheet.dll
+C:\Users\jarom\Desktop\PG_EXER\Para\parasheet (2)\obj\Release\net9.0\Parasheet.pdb
+C:\Users\jarom\Desktop\PG_EXER\Para\parasheet (2)\obj\Release\net9.0\Parasheet.genruntimeconfig.cache
+C:\Users\jarom\Desktop\PG_EXER\Para\parasheet (2)\obj\Release\net9.0\ref\Parasheet.dll
